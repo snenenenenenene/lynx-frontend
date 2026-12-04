@@ -128,6 +128,12 @@
     "decode-uri-component": "^0.5.1",
     "babel-core": {
       "json5": "^1.0.2"
+    },
+    "markdown-it": "^14.3.3",
+    "linkify-it": "^5.0.2",
+    "testem": {
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.8"
     }
   }
 }
